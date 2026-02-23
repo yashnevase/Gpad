@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Coverage
+coverage/
+
+# Cache
+.vite/
+.eslintcache
+
+# Ignore markdown docs if not needed in repo
+*.md
+
+# Env files are intentionally tracked per user request
